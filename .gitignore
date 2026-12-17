@@ -1,0 +1,67 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local secrets & runtime configuration (NEVER commit real API keys)
+config.json
+config.json.tmp
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+
+# Build & share bundle outputs
+dist/
+build/
+stress_test_report.json
+
+# Logs
+*.log
+logs/
+
+# Temporary screenshots, audio captures & scratch outputs
+*.wav
+*.pcm
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+screenshots/
+recordings/
+tmp/
+temp/
+
+# Large local model binaries
+models/
+*.onnx
+*.bin
+*.pt
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp

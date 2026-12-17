@@ -1,0 +1,17 @@
+# Orca Voice Input - Core Runtime Dependencies
+# Target Environment: Windows 10/11, Python 3.11 or 3.12 (with standard library tkinter enabled)
+# Note: Official python.org Windows installers include tkinter by default (ensure "tcl/tk and IDLE" is checked).
+
+# Audio capture & DSP (VAD / AGC)
+numpy>=1.26.0
+sounddevice>=0.4.6
+
+# Cloud streaming & fast LLM polish / summary
+websockets>=15.0
+httpx>=0.27.0
+google-genai>=1.20.0
+
+# Global hotkey, system tray & programmatic icons
+pynput>=1.7.7
+pystray>=0.19.5
+pillow>=10.0.0
