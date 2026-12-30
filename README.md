@@ -1,5 +1,7 @@
 # Orca Voice Input
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE)
+
 Windows 低延迟桌面后台语音输入工具，支持 **阿里云百炼 DashScope Realtime (`qwen3-asr-flash-realtime`)** 与 **Google Gemini Live Transcribe (`gemini-3.5-transcribe-live`)** 双云端实时流式引擎。
 
 ## 核心特性
@@ -48,3 +50,7 @@ Windows 低延迟桌面后台语音输入工具，支持 **阿里云百炼 DashS
 ## 安全说明
 
 - 本地 `config.json`、`.env*`、`*.key`、`*.log`、`dist/`、`build/` 等均已在 `.gitignore` 中忽略，请勿将任何个人 API Key 或日志文件提交到版本库。
+
+## License
+
+本项目采用 **MIT + No Capture License (MITNC-1.1)** 协议发布，详见 [LICENSE](./LICENSE)。
